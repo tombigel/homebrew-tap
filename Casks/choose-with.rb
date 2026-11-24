@@ -12,7 +12,7 @@ cask "choose-with" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "ChooseWith.app"
   binary "#{appdir}/ChooseWith.app/Contents/MacOS/ChooseWith", target: "choosewith"
