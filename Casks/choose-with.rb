@@ -2,7 +2,7 @@ cask "choose-with" do
   version "1.2.0"
   sha256 "b1070ec8cb860c2f9e6137445174082eebb50d2d39b80491e5bf0915b2dd6b08"
 
-  url "https://github.com/tombigel/ChooseWith/releases/download/v#{version}/ChooseWith-#{version}.zip"
+  url "https://github.com/tombigel/ChooseWith/releases/download/v#{version}/ChooseWith-#{version}-homebrew.zip"
   name "Choose With"
   desc "Choose which app opens a file, every time you open it"
   homepage "https://github.com/tombigel/ChooseWith"
