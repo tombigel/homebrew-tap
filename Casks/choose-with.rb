@@ -1,6 +1,6 @@
 cask "choose-with" do
-  version "1.1.0"
-  sha256 "8df17224078c7c70ce7c8dcb37950c55d0633b814b1a2f998443f0591b14327f"
+  version "1.2.0"
+  sha256 "b1070ec8cb860c2f9e6137445174082eebb50d2d39b80491e5bf0915b2dd6b08"
 
   url "https://github.com/tombigel/ChooseWith/releases/download/v#{version}/ChooseWith-#{version}.zip"
   name "Choose With"
