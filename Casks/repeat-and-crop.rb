@@ -1,6 +1,6 @@
 cask "repeat-and-crop" do
-  version "1.0.0"
-  sha256 "cf66030d5726c1bad481f268331b526a1e8b844537cc2e0614c7f5937cc7d938"
+  version "1.0.1"
+  sha256 "8a8b412c510f5b7af17a2b1dc2f5a8b4ee8152c0aacb345a38ab2de5ebe609b9"
 
   url "https://github.com/tombigel/RepeatAndCrop/releases/download/v#{version}/RepeatAndCrop-#{version}-homebrew.zip"
   name "Repeat & Crop"
